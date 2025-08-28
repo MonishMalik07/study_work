@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Resources</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: white;
+    }
+
+    /* Navigation Section */
+    .nav-section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      width: 90%;
+      max-width: 1000px;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+      backdrop-filter: blur(8px);
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: scale(1.05);
+    }
+
+    /* Flipbook Section */
+    .flipbook-section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #111;
+      padding: 20px;
+    }
+
+    .flipbook-placeholder {
+      width: 90%;
+      max-width: 900px;
+      height: 80%;
+      background: #222;
+      border-radius: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #aaa;
+      font-size: 1.2rem;
+    }
+
+    /* Mobile layout */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      .btn {
+        font-size: 1.2rem;
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <section class="nav-section">
+    <div class="container">
+      <a href="#answers" class="btn">Answer</a>
+      <a href="#testpapers" class="btn">Test Papers</a>
+      <a href="#videos" class="btn">Video Lectures</a>
+    </div>
+  </section>
+
+  <!-- Flipbook -->
+  <section class="flipbook-section" id="flipbook">
+    <div class="flipbook-placeholder">
+      📖 Flipbook will appear here (embed PDF/HTML flipbook)
+    </div>
+  </section>
+</body>
+</html>
+
